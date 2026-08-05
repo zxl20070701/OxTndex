@@ -41,6 +41,10 @@
 
 - [Google机器学习中文地址](https://developers.google.cn/machine-learning?hl=zh-cn)
 
+## 免费工具
+
+- [FileZilla开源免费FTP](https://filezilla-project.org/)
+
 ## 版权
 
 MIT License
