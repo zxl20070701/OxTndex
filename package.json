@@ -1,0 +1,23 @@
+{
+  "name": "oxtndex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "不错的开源项目、工具、网站或资源等共享平台",
+  "scripts": {
+    "dev": "webpack serve --config config/webpack.config.js --mode development",
+    "build": "webpack --config config/webpack.config.js --mode production && node scripts/post-build.js"
+  },
+  "dependencies": {
+    "vislite": "^2.0.0",
+    "zipaper": "^0.6.0-alpha.2"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.105.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
+
